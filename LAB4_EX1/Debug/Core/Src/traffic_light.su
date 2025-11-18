@@ -1,0 +1,6 @@
+traffic_light.c:9:6:init	8	static
+traffic_light.c:20:6:LED_RED	16	static
+traffic_light.c:37:6:LED_GREEN	16	static
+traffic_light.c:54:6:LED_YELLOW	16	static
+traffic_light.c:71:6:led_Blink	8	static
+traffic_light.c:98:6:check_light	4	static

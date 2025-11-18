@@ -1,0 +1,3 @@
+ledsegment.c:10:6:display7SEG	16	static
+ledsegment.c:227:6:update7SEG	16	static
+ledsegment.c:251:6:updateLedBuffer	16	static
